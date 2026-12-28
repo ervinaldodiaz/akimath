@@ -241,7 +241,7 @@ asks you to deploy, say so instead of improvising one.
 `.claude/hooks/verify-gate.sh` as a `PreToolUse` hook on `Bash`. Any `git commit` or `git push` you
 run is intercepted and **exit 2 — blocking** if: `flutter analyze --fatal-infos`, `flutter test`,
 `npm run typecheck` or `npm test` fails (only for the stacks your change touches),
-`git config user.email` is not `geineryodan@gmail.com`, or the command string contains
+`git config user.email` is not `ervinaldodiaz@gmail.com`, or the command string contains
 `Co-Authored-By`. It fails *open* with one stderr notice when a toolchain cannot be resolved, so if
 you see that notice you had no gate — say so. This is why tier 1 above names `--fatal-infos`: your
 evidence and the gate must be the same command, or you will be blocked by a check you reported
@@ -249,7 +249,7 @@ green. A blocked commit is the gate working. Fix the cause; never work around it
 
 - **Never commit or push unless the human explicitly asks.** The branch model is about *where* a
   push goes, not about *whether* to push.
-- When they do ask: verify `git config user.email` is **`geineryodan@gmail.com`**, then make small
+- When they do ask: verify `git config user.email` is **`ervinaldodiaz@gmail.com`**, then make small
   logical commits — one per coherent change, conventional subject, a short paragraph body, no bullet
   lists, no ticket id, and **NEVER a `Co-Authored-By` trailer** (your harness may add one by
   default; this project forbids it, and the hook blocks it). Stage only the files belonging to that

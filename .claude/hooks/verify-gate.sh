@@ -91,7 +91,7 @@ set -uo pipefail
 #                          branch looks like 656 changed files, so the gate
 #                          could never scope itself to the change under it.
 #   AKIMATH_COMMIT_EMAIL   required git commit identity. Default
-#                          geineryodan@gmail.com.
+#                          ervinaldodiaz@gmail.com.
 #   AKIMATH_FLUTTER_BIN    absolute path to flutter, when PATH does not carry it.
 #   AKIMATH_NPM_BIN        absolute path to npm, when PATH does not carry it.
 #                          Neither is set, and neither needs to be: a hook does
@@ -213,7 +213,7 @@ set -uo pipefail
 # proves nothing.
 
 BASE_REF="${AKIMATH_GATE_BASE:-origin/main}"
-REQUIRED_EMAIL="${AKIMATH_COMMIT_EMAIL:-geineryodan@gmail.com}"
+REQUIRED_EMAIL="${AKIMATH_COMMIT_EMAIL:-ervinaldodiaz@gmail.com}"
 TIMEOUT_SECONDS="${AKIMATH_GATE_TIMEOUT:-600}"
 # Seconds between the polite SIGTERM and the SIGKILL, so a runner that traps
 # TERM gets to flush what it had before the group is torn down.
