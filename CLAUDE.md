@@ -877,7 +877,7 @@ back the day something else is written down without one.)*
 
 ## Git
 
-Commit email is `geineryodan@gmail.com` — verify `git config user.email` before committing.
+Commit email is `ervinaldodiaz@gmail.com` — verify `git config user.email` before committing.
 
 **`main` is the trunk, and `dev` is not the working branch any more.** `dev` stopped at pull
 request #6 on 2026-08-17 and everything since — #7 onward — has been merged into `main`, so

@@ -159,7 +159,7 @@ const String _issuedContent = '''
 ''';
 
 const LinkedSession _session = LinkedSession(
-  email: 'geineryodan@gmail.com',
+  email: 'ervinaldodiaz@gmail.com',
   accessToken: 'token',
   ageBand: AgeBand.adult,
 );

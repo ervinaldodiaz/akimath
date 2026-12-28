@@ -502,7 +502,7 @@ credit.
 
 ## GIT — Commits & branches
 
-- **GIT-1** MUST: `git config user.email` is `geineryodan@gmail.com` — verify before committing —
+- **GIT-1** MUST: `git config user.email` is `ervinaldodiaz@gmail.com` — verify before committing —
   and **NEVER** add a `Co-Authored-By` trailer or any other tool-attribution line to a commit
   message.
 
